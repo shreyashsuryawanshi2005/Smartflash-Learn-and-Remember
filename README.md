@@ -31,7 +31,7 @@ The application helps users create, organize, study, and track their learning pr
 ## 📱 App Screenshots
 
 ### Welcome Screen
-![Welcome Screen](SmartFlash_Screenshots/01_Welcome.png.jpg)
+![Welcome Screen](01_Welcome.png.jpg)
 
 ### Login Screen
 ![Login Screen](SmartFlash_Screenshots/02_Login.png.jpg)
