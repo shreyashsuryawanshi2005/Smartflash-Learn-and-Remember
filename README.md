@@ -1,17 +1,78 @@
-# smartflash
+# 📚 SmartFlash – Learn & Remember
 
-A new Flutter project.
+SmartFlash is a Flutter-based mobile application designed to make learning and revision easier through digital flashcards.
 
-## Getting Started
+The application helps users create, organize, study, and track their learning progress.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- User Registration and Login
+- Firebase Authentication
+- Forgot Password
+- Create, Edit and Delete Flashcards
+- Search Flashcards
+- Organize Flashcards by Categories
+- Show and Hide Answers
+- Mark Flashcards as Learned
+- Track Learning Progress
+- SQLite Local Database
+- Modern Dark Theme UI
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Firebase Authentication
+- SQLite Database
+- Android Studio
+- Visual Studio Code
+- Git & GitHub
+
+## 📱 App Screenshots
+
+Application screenshots will be added here.
+
+## ⚙️ Installation Instructions
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+- Android Emulator or Android Device
+
+### Steps to Run
+
+1. Clone this repository:
+
+   git clone https://github.com/shreyashsuryawanshi2005/Smartflash-Learn-and-Remember.git
+
+2. Open the project folder:
+
+   cd smartflash
+
+3. Install dependencies:
+
+   flutter pub get
+
+4. Configure Firebase using your own Firebase project configuration.
+
+5. Run the application:
+
+   flutter run
+
+## 🎯 Project Objective
+
+The objective of SmartFlash is to provide an easy and effective digital learning platform where users can study information using flashcards and monitor their learning progress.
+
+## 👨‍💻 Developed By
+
+**Shreyash Suryawanshi**
+
+Flutter App Developer | B.E. Mechanical Engineering Student
+
+Developed as part of the **CodeAlpha App Development Internship**.
+
+## 📄 License
+
+This project is developed for educational and internship purposes.
