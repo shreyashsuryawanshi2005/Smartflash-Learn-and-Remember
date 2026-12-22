@@ -30,7 +30,26 @@ The application helps users create, organize, study, and track their learning pr
 
 ## 📱 App Screenshots
 
-Application screenshots will be added here.
+### Welcome Screen
+![Welcome Screen](SmartFlash_Screenshots/01_Welcome.png.jpg)
+
+### Login Screen
+![Login Screen](SmartFlash_Screenshots/02_Login.png.jpg)
+
+### Dashboard
+![Dashboard](SmartFlash_Screenshots/03_Dashboard.png.jpg)
+
+### Flashcards
+![Flashcards](SmartFlash_Screenshots/04_Flashcards.png.jpg)
+
+### Add Flashcard
+![Add Flashcard](SmartFlash_Screenshots/05_Add_Flashcard.png.jpg)
+
+### Learning Progress
+![Learning Progress](SmartFlash_Screenshots/06_Progress.png.jpg)
+
+### Settings
+![Settings](SmartFlash_Screenshots/07_Settings.png.jpg)
 
 ## ⚙️ Installation Instructions
 
